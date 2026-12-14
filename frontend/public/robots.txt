@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /buyer/
+Disallow: /seller/
+Disallow: /dashboard
+Disallow: /profile
+
+Sitemap: https://pashubazaar.in/sitemap.xml
