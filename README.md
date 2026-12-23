@@ -30,3 +30,23 @@ PashuBazaar aims to make livestock trading more accessible, organized, and trans
 - Livestock transportation assistance.
 - Secure payment integration.
 
+
+
+
+## 📸 Screenshots
+
+### Homepage
+![PashuBazaar Homepage](screenshots/Homepage.png)
+
+### Buy Animals
+![Buy Animals](screenshots/BuyerProfile.png)
+
+### Seller Dashboard
+![Seller Dashboard](screenshots/SellerProfile.png)
+
+### Working
+![Admin Dashboard](screenshots/WorkingInfo.png)
+
+### Categories
+![Category] (screenshots/Categories.png)
+
