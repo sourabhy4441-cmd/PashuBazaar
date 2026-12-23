@@ -48,5 +48,5 @@ PashuBazaar aims to make livestock trading more accessible, organized, and trans
 ![Working](screenshots/WorkingInfo.png)
 
 ### Category
-![Category](screenshots\Categories.png)
+![Category](screenshots\Categories2.png)
 
